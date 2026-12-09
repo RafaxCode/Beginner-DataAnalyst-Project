@@ -52,10 +52,11 @@ plantation_data = plantation_data[0:5]
 
 x = plantation_data["Provinsi"]
 y = plantation_data["Kelapa Sawit"]
+plantation_colors = ["#2E7D32", "#F9A825", "#EF6C00", "#1565C0", "#6A1B9A"]
 
 plt.figure(figsize=(12,12))
 
-plt.bar(x, y)
+plt.bar(x, y, color=plantation_colors)
 plt.title("5 Provinsi Penghasil Kelapa Sawit Terbesar (2022)")
 plt.xlabel("Provinsi")
 plt.ylabel("Kelapa Sawit")
@@ -66,10 +67,11 @@ deforestation_data = deforestation_data[0:5]
 
 x = deforestation_data["Provinsi"]
 y = deforestation_data["2021-2022"]
+deforestation_colors = ["#C62828", "#AD1457", "#4E342E", "#00838F", "#546E7A"]
 
 plt.figure(figsize=(12,12))
 
-plt.bar([textwrap.fill(nama, 15) for nama in x], y)
+plt.bar([textwrap.fill(nama, 15) for nama in x], y, color=deforestation_colors)
 plt.title("Jumlah Deforestasi Lahan Tahun 2021-2022")
 plt.xlabel("Provinsi")
 plt.ylabel("Wilayah Deforestasi")
